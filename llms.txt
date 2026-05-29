@@ -1,0 +1,26 @@
+# Bankoro: Crypto Payment Gateway
+
+> Bankoro is a crypto payment gateway for merchants. Accept Bitcoin, Ethereum, USDT and 50+ cryptocurrencies with low fees and instant settlement. Supports SaaS, e-commerce, iGaming, and offline businesses. Available in Russian and English.
+
+## Products and services
+
+- [For SaaS businesses](https://bankoro.pro/saas): crypto payment integration for subscription-based SaaS products.
+- [For e-commerce](https://bankoro.pro/ecommerce): checkout integration for online stores accepting cryptocurrency.
+- [For iGaming operators](https://bankoro.pro/igaming): gaming-industry crypto payment processing.
+- [For offline businesses](https://bankoro.pro/offline): POS and offline merchant crypto acceptance.
+
+## Content
+
+- [Blog](https://bankoro.pro/blog): articles on crypto payments, blockchain adoption, industry insights.
+
+## Key features
+
+- Low fees (below 1% typical)
+- Support for BTC, ETH, USDT and 50+ cryptocurrencies
+- API-first integration
+- Multi-industry: SaaS, e-commerce, iGaming, offline
+- Bilingual support: Russian and English
+
+## Contact
+
+- Main site: https://bankoro.pro
